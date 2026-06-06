@@ -1,0 +1,12 @@
+{
+  "name": "Celestial Islands",
+  "author": "CD7567",
+  "dark": true,
+  "parentTheme": "Islands Dark",
+  "colors": {
+    "primaryRed": "#821010"
+  },
+  "ui": {
+    "Button.background": "primaryRed"
+  }
+}

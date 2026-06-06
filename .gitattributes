@@ -1,0 +1,53 @@
+# Auto detect text files
+* text=auto
+
+# Linux scripts should use lf
+gradlew        text eol=lf
+*.sh           text eol=lf
+
+# Windows scripts should use crlf
+*.bat          text eol=crlf
+*.cmd          text eol=crlf
+
+# Source code files lf standard
+*.java                         text eol=lf diff=java
+*.py                           text eol=lf
+*.js                           text eol=lf
+*.ts                           text eol=lf
+*.html                         text eol=lf diff=html
+*.css                          text eol=lf
+*.scss                         text eol=lf
+*.sql                          text eol=lf
+
+# Build tool files lf standard
+pom.xml                        text eol=lf
+build.gradle                   text eol=lf
+build.gradle.kts               text eol=lf
+package.json                   text eol=lf
+requirements.txt               text eol=lf
+
+# Config files lf standard
+*.yml                          text eol=lf
+*.yaml                         text eol=lf
+*.json                         text eol=lf
+*.xml                          text eol=lf
+*.properties                   text eol=lf
+
+# Doc files lf standard
+*.md                           text eol=lf
+*.txt                          text eol=lf
+*.adoc                         text eol=lf
+
+# Dockerfiles lf standard
+Dockerfile*                    text eol=lf
+*.dockerfile                   text eol=lf
+
+# Binary definitions
+*.png                          binary
+*.jpg                          binary
+*.jpeg                         binary
+*.gif                          binary
+*.pdf                          binary
+*.jar                          binary
+*.war                          binary
+*.zip                          binary

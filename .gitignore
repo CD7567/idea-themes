@@ -1,0 +1,27 @@
+# Build output
+/out/
+/build/
+**/build/
+/.gradle/
+**/.gradle/
+
+# Gradle IntelliJ Plugin (sandbox)
+/sandbox/
+**/sandbox/
+.intellijPlatform/
+**/.intellijPlatform/
+
+# Packaged plugins
+*.jar
+*.zip
+!gradle/wrapper/gradle-wrapper.jar
+
+# IntelliJ IDEA (local project metadata)
+.idea/
+*.iml
+*.iws
+.idea_modules/
+
+.DS_Store
+Thumbs.db
+*.log
